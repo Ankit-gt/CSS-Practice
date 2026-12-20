@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard Layout</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .dashboard {
+            display: flex;
+            width: 100%;
+            min-height: 300px;
+            gap: 15px;
+            background-color: #e5e7eb;
+            padding: 15px;
+            margin-bottom: 30px;
+        }
+
+        .section {
+            width: 150px;
+            padding: 25px;
+            color: white;
+            text-align: center;
+        }
+
+        .sidebar {
+            background-color: #2563eb;
+            flex-grow: 1;
+        }
+
+        .main-content {
+            background-color: #16a34a;
+            flex-grow: 3;
+        }
+
+        .notifications {
+            background-color: #ea580c;
+            flex-grow: 1;
+        }
+
+        .ratio-one-two-one .sidebar,
+        .ratio-one-two-one .notifications {
+            flex-grow: 1;
+        }
+
+        .ratio-one-two-one .main-content {
+            flex-grow: 2;
+        }
+
+        .zero-grow .sidebar {
+            flex-grow: 0;
+        }
+
+        .zero-grow .main-content {
+            flex-grow: 3;
+        }
+
+        .zero-grow .notifications {
+            flex-grow: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Dashboard - flex-grow: 1, 3, 1</h2>
+
+    <div class="dashboard">
+        <div class="section sidebar">Sidebar</div>
+        <div class="section main-content">Main Content</div>
+        <div class="section notifications">Notifications</div>
+    </div>
+
+    <h2>Dashboard - flex-grow: 1, 2, 1</h2>
+
+    <div class="dashboard ratio-one-two-one">
+        <div class="section sidebar">Sidebar</div>
+        <div class="section main-content">Main Content</div>
+        <div class="section notifications">Notifications</div>
+    </div>
+
+    <h2>Dashboard - Sidebar flex-grow: 0</h2>
+
+    <div class="dashboard zero-grow">
+        <div class="section sidebar">Sidebar</div>
+        <div class="section main-content">Main Content</div>
+        <div class="section notifications">Notifications</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Article Layout</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .articles {
+            display: flex;
+            background-color: #e5e7eb;
+            padding: 15px;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .article {
+            flex-grow: 0;
+            flex-shrink: 0;
+            padding: 25px;
+            color: white;
+        }
+
+        .article-one {
+            background-color: #2563eb;
+            flex-basis: 200px;
+        }
+
+        .article-two {
+            background-color: #16a34a;
+            flex-basis: 400px;
+        }
+
+        .article-three {
+            background-color: #ea580c;
+            flex-basis: 250px;
+        }
+
+        .column-layout {
+            flex-direction: column;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Latest Articles - Row Direction</h2>
+
+    <div class="articles">
+        <div class="article article-one">
+            <h3>Technology</h3>
+            <p>Technology news and updates.</p>
+        </div>
+        <div class="article article-two">
+            <h3>Programming</h3>
+            <p>Programming tutorials and resources.</p>
+        </div>
+        <div class="article article-three">
+            <h3>Design</h3>
+            <p>Latest design trends.</p>
+        </div>
+    </div>
+
+    <h2>Latest Articles - Column Direction</h2>
+
+    <div class="articles column-layout">
+        <div class="article article-one">
+            <h3>Technology</h3>
+            <p>Technology news and updates.</p>
+        </div>
+        <div class="article article-two">
+            <h3>Programming</h3>
+            <p>Programming tutorials and resources.</p>
+        </div>
+        <div class="article article-three">
+            <h3>Design</h3>
+            <p>Latest design trends.</p>
+        </div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>

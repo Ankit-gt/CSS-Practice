@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pricing Plans</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .pricing {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            height: 450px;
+            background-color: #e5e7eb;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        .align-start {
+            align-items: flex-start;
+        }
+
+        .align-end {
+            align-items: flex-end;
+        }
+
+        .align-center {
+            align-items: center;
+        }
+
+        .column-layout {
+            flex-direction: column;
+            align-items: center;
+            height: 900px;
+        }
+
+        .plan {
+            width: 200px;
+            background-color: white;
+            padding: 20px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        .basic {
+            height: 220px;
+        }
+
+        .standard {
+            height: 280px;
+        }
+
+        .premium {
+            height: 340px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #2563eb;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Choose Your Plan - align-items: flex-start</h2>
+
+    <div class="pricing align-start">
+
+        <div class="plan basic">
+            <h3>Basic</h3>
+            <h2>₹499</h2>
+            <p>Basic Features</p>
+            <button>Choose</button>
+        </div>
+
+        <h2>Choose Your Plan - align-items: flex-end</h2>
+
+        <div class="pricing align-end">
+            <div class="plan basic">
+                <h3>Basic</h3>
+                <h2>₹499</h2>
+                <p>Basic Features</p>
+                <button>Choose</button>
+            </div>
+
+            <div class="plan standard">
+                <h3>Standard</h3>
+                <h2>₹999</h2>
+                <p>Standard Features</p>
+                <button>Choose</button>
+            </div>
+
+            <div class="plan premium">
+                <h3>Premium</h3>
+                <h2>₹1499</h2>
+                <p>All Features</p>
+                <button>Choose</button>
+            </div>
+        </div>
+
+        <h2>Choose Your Plan - align-items: center</h2>
+
+        <div class="pricing align-center">
+            <div class="plan basic">
+                <h3>Basic</h3>
+                <h2>₹499</h2>
+                <p>Basic Features</p>
+                <button>Choose</button>
+            </div>
+
+            <div class="plan standard">
+                <h3>Standard</h3>
+                <h2>₹999</h2>
+                <p>Standard Features</p>
+                <button>Choose</button>
+            </div>
+
+            <div class="plan premium">
+                <h3>Premium</h3>
+                <h2>₹1499</h2>
+                <p>All Features</p>
+                <button>Choose</button>
+            </div>
+        </div>
+
+        <h2>Choose Your Plan - flex-direction: column</h2>
+
+        <div class="pricing column-layout">
+            <div class="plan basic">
+                <h3>Basic</h3>
+                <h2>₹499</h2>
+                <p>Basic Features</p>
+                <button>Choose</button>
+            </div>
+
+            <div class="plan standard">
+                <h3>Standard</h3>
+                <h2>₹999</h2>
+                <p>Standard Features</p>
+                <button>Choose</button>
+            </div>
+
+            <div class="plan premium">
+                <h3>Premium</h3>
+                <h2>₹1499</h2>
+                <p>All Features</p>
+                <button>Choose</button>
+            </div>
+        </div>
+
+        <div class="plan standard">
+            <h3>Standard</h3>
+            <h2>₹999</h2>
+            <p>Standard Features</p>
+            <button>Choose</button>
+        </div>
+
+        <div class="plan premium">
+            <h3>Premium</h3>
+            <h2>₹1499</h2>
+            <p>All Features</p>
+            <button>Choose</button>
+        </div>
+
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>

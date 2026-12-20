@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Gallery</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .gallery {
+            display: flex;
+            gap: 15px;
+            background-color: #e5e7eb;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        .nowrap {
+            flex-wrap: nowrap;
+        }
+
+        .wrap {
+            flex-wrap: wrap;
+        }
+
+        .wrap-reverse {
+            flex-wrap: wrap-reverse;
+        }
+
+        .image-card {
+            width: 200px;
+            height: 180px;
+            background-color: #7c3aed;
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>flex-wrap: nowrap</h2>
+
+    <div class="gallery nowrap">
+        <div class="image-card">Image 1</div>
+        <div class="image-card">Image 2</div>
+        <div class="image-card">Image 3</div>
+        <div class="image-card">Image 4</div>
+        <div class="image-card">Image 5</div>
+        <div class="image-card">Image 6</div>
+        <div class="image-card">Image 7</div>
+        <div class="image-card">Image 8</div>
+    </div>
+
+    <h2>flex-wrap: wrap</h2>
+
+    <div class="gallery wrap">
+        <div class="image-card">Image 1</div>
+        <div class="image-card">Image 2</div>
+        <div class="image-card">Image 3</div>
+        <div class="image-card">Image 4</div>
+        <div class="image-card">Image 5</div>
+        <div class="image-card">Image 6</div>
+        <div class="image-card">Image 7</div>
+        <div class="image-card">Image 8</div>
+    </div>
+
+    <h2>flex-wrap: wrap-reverse</h2>
+
+    <div class="gallery wrap-reverse">
+        <div class="image-card">Image 1</div>
+        <div class="image-card">Image 2</div>
+        <div class="image-card">Image 3</div>
+        <div class="image-card">Image 4</div>
+        <div class="image-card">Image 5</div>
+        <div class="image-card">Image 6</div>
+        <div class="image-card">Image 7</div>
+        <div class="image-card">Image 8</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>
