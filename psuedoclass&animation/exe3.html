@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Section</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        .blog-section {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .section-heading {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 10px;
+            padding: 0 42px;
+            color: #263238;
+        }
+
+        .section-heading::before {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 0;
+            width: 32px;
+            height: 4px;
+            background-color: #1565c0;
+            border-radius: 2px;
+            transform: translateY(-50%);
+        }
+
+        .section-heading::after {
+            content: "";
+            position: absolute;
+            top: 50%;
+            right: 8px;
+            width: 12px;
+            height: 12px;
+            background-color: #ef6c00;
+            border-radius: 50%;
+            transform: translateY(-50%);
+        }
+
+        .articles {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+            text-align: left;
+        }
+
+        .article-card {
+            padding: 24px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .article-card h2 {
+            position: relative;
+            margin-top: 0;
+            padding-top: 28px;
+        }
+
+        .article-card h2::before {
+            content: "ARTICLE";
+            position: absolute;
+            top: 0;
+            left: 0;
+            padding: 4px 8px;
+            color: #ffffff;
+            background-color: #1565c0;
+            border-radius: 4px;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="blog-section">
+
+        <h1 class="section-heading">Latest Articles</h1>
+
+        <p>Explore our latest articles and tutorials.</p>
+
+        <div class="articles">
+
+            <article class="article-card">
+                <h2>Getting Started with HTML</h2>
+                <p>Learn the basics of building web pages.</p>
+            </article>
+
+            <article class="article-card">
+                <h2>Understanding CSS Layouts</h2>
+                <p>Explore different ways to structure web pages.</p>
+            </article>
+
+            <article class="article-card">
+                <h2>Introduction to JavaScript</h2>
+                <p>Understand how to make websites interactive.</p>
+            </article>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

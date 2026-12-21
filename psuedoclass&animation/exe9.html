@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            color: #263238;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            padding: 18px clamp(20px, 5vw, 70px);
+            background-color: #263238;
+            color: #ffffff;
+        }
+
+        .navbar h2 {
+            margin: 0;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .nav-links a {
+            padding: 8px 12px;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: color 0.3s ease, background-color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #263238;
+            background-color: #ffca28;
+        }
+
+        .intro,
+        .skills,
+        .projects {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: clamp(35px, 7vw, 80px) clamp(20px, 5vw, 60px);
+        }
+
+        .intro {
+            text-align: center;
+        }
+
+        .intro h1 {
+            position: relative;
+            display: inline-block;
+            margin: 0 0 20px;
+            font-size: clamp(2.4rem, 8vw, 5rem);
+        }
+
+        .intro h1::after {
+            content: "";
+            position: absolute;
+            left: 10%;
+            bottom: -10px;
+            width: 80%;
+            height: 5px;
+            background: linear-gradient(90deg, #1565c0, #ef6c00);
+            border-radius: 3px;
+        }
+
+        .intro p {
+            max-width: 650px;
+            margin: 24px auto;
+            line-height: 1.6;
+        }
+
+        button {
+            padding: 12px 24px;
+            color: #ffffff;
+            background-color: #1565c0;
+            border: 0;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .skills {
+            text-align: center;
+        }
+
+        .skill-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill-list span {
+            padding: 10px 18px;
+            background-color: #dbeafe;
+            border-radius: 20px;
+        }
+
+        .projects h2 {
+            text-align: center;
+        }
+
+        .project-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            padding: 25px;
+            background-color: #ffffff;
+            border: 1px solid #dddddd;
+            border-radius: 8px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        @media (max-width: 600px) {
+            .navbar {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .nav-links {
+                justify-content: center;
+            }
+
+            .intro,
+            .skills,
+            .projects {
+                padding-top: 35px;
+                padding-bottom: 35px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>MyPortfolio</h2>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Skills</a>
+            <a href="#">Projects</a>
+        </div>
+    </nav>
+
+    <section class="intro">
+        <h1>Hello, I'm Alex</h1>
+        <p>I'm a frontend developer who enjoys building websites.</p>
+        <button>View My Work</button>
+    </section>
+
+    <section class="skills">
+        <h2>My Skills</h2>
+
+        <div class="skill-list">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>React</span>
+        </div>
+    </section>
+
+    <section class="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <h3>Weather App</h3>
+                <p>A website that displays weather information.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Task Manager</h3>
+                <p>A simple interface for managing daily tasks.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Online Store</h3>
+                <p>A website for displaying products.</p>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>

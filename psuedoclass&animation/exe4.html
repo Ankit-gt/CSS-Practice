@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Bar</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            padding: 18px;
+            background-color: #263238;
+        }
+
+        .navbar a {
+            position: relative;
+            padding: 10px 16px;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: color 0.3s ease, background-color 0.3s ease;
+        }
+
+        .navbar a::after {
+            content: "";
+            position: absolute;
+            left: 16px;
+            right: 16px;
+            bottom: 5px;
+            height: 2px;
+            background-color: #ffca28;
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+
+        .navbar a:first-child {
+            color: #ffca28;
+            background-color: rgba(255, 255, 255, 0.12);
+        }
+
+        .navbar a:hover {
+            color: #ffca28;
+            background-color: rgba(255, 255, 255, 0.12);
+        }
+
+        .navbar a:hover::after {
+            transform: scaleX(1);
+        }
+
+        @media (max-width: 480px) {
+            .navbar {
+                gap: 4px;
+                padding: 12px;
+            }
+
+            .navbar a {
+                padding: 8px 10px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Projects</a>
+        <a href="#">Contact</a>
+
+    </nav>
+
+</body>
+</html>

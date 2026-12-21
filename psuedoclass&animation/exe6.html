@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradient Landing Page</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            padding: 60px 8%;
+            color: #ffffff;
+            background: linear-gradient(135deg, #0d47a1, #512da8 55%, #00838f);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 620px;
+        }
+
+        h1 {
+            margin: 0 0 20px;
+            font-size: clamp(2.5rem, 7vw, 5rem);
+            line-height: 1.1;
+        }
+
+        p {
+            max-width: 520px;
+            margin: 0 0 30px;
+            font-size: clamp(1rem, 2vw, 1.25rem);
+            line-height: 1.6;
+        }
+
+        button {
+            padding: 14px 28px;
+            color: #ffffff;
+            background: linear-gradient(90deg, #ff8f00, #e65100);
+            border: 0;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .decoration {
+            position: absolute;
+            right: -80px;
+            bottom: -120px;
+            width: 420px;
+            height: 420px;
+            background: radial-gradient(circle at 35% 35%, #ffffff, #80deea 35%, #7c4dff 70%);
+            border-radius: 50%;
+            opacity: 0.9;
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                padding: 40px 24px;
+            }
+
+            .decoration {
+                right: -190px;
+                bottom: -160px;
+                width: 360px;
+                height: 360px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+
+        <div class="hero-content">
+            <h1>Build Something Amazing</h1>
+
+            <p>
+                Discover innovative solutions for your next big idea.
+            </p>
+
+            <button>Get Started</button>
+        </div>
+
+        <div class="decoration"></div>
+
+    </section>
+
+</body>
+</html>

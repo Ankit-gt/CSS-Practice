@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weekly Timetable</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .timetable {
+            display: grid;
+            grid-template-columns: 1fr repeat(5, 1fr);
+            grid-template-rows: repeat(6, 1fr);
+            gap: 10px;
+            min-width: 700px;
+        }
+
+        .cell {
+            background-color: #e3f2fd;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #90a4ae;
+        }
+
+        .heading {
+            background-color: #263238;
+            color: white;
+        }
+
+        .time {
+            background-color: #cfd8dc;
+        }
+
+        .subject:nth-child(6n + 2) {
+            background-color: #bbdefb;
+        }
+
+        .subject:nth-child(6n + 3) {
+            background-color: #c8e6c9;
+        }
+
+        .subject:nth-child(6n + 4) {
+            background-color: #ffe0b2;
+        }
+
+        .subject:nth-child(6n + 5) {
+            background-color: #d1c4e9;
+        }
+
+        .subject:nth-child(6n) {
+            background-color: #f8bbd0;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Weekly Class Timetable</h1>
+
+    <div class="timetable">
+
+        <div class="cell heading">Time</div>
+        <div class="cell heading">Monday</div>
+        <div class="cell heading">Tuesday</div>
+        <div class="cell heading">Wednesday</div>
+        <div class="cell heading">Thursday</div>
+        <div class="cell heading">Friday</div>
+
+        <div class="cell time">9 AM</div>
+        <div class="cell subject">HTML</div>
+        <div class="cell subject">CSS</div>
+        <div class="cell subject">JavaScript</div>
+        <div class="cell subject">React</div>
+        <div class="cell subject">DSA</div>
+
+        <div class="cell time">10 AM</div>
+        <div class="cell subject">CSS</div>
+        <div class="cell subject">JavaScript</div>
+        <div class="cell subject">HTML</div>
+        <div class="cell subject">DSA</div>
+        <div class="cell subject">React</div>
+
+        <div class="cell time">11 AM</div>
+        <div class="cell subject">JavaScript</div>
+        <div class="cell subject">React</div>
+        <div class="cell subject">DSA</div>
+        <div class="cell subject">HTML</div>
+        <div class="cell subject">CSS</div>
+
+        <div class="cell time">12 PM</div>
+        <div class="cell subject">React</div>
+        <div class="cell subject">DSA</div>
+        <div class="cell subject">CSS</div>
+        <div class="cell subject">JavaScript</div>
+        <div class="cell subject">HTML</div>
+
+        <div class="cell time">1 PM</div>
+        <div class="cell subject">DSA</div>
+        <div class="cell subject">HTML</div>
+        <div class="cell subject">React</div>
+        <div class="cell subject">CSS</div>
+        <div class="cell subject">JavaScript</div>
+
+    </div>
+
+</body>
+</html>
